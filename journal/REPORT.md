@@ -4,28 +4,28 @@ Sesgo aplicado al cono: 0. Las lecturas son contexto y se validan aquí hacia ad
 
 ## BTC
 
-Predicciones guardadas: **33**. Puntuadas (vencidas): **62**.
+Predicciones guardadas: **34**. Puntuadas (vencidas): **64**.
 
 ### Cobertura del cono
 
 | Horizonte | n | Dentro del 50 % | Dentro del 90 % |
 |---|---|---|---|
-| 24 h | 32 | 31 % | 88 % |
-| 72 h | 30 | 53 % | 90 % |
+| 24 h | 33 | 30 % | 85 % |
+| 72 h | 31 | 52 % | 87 % |
 
 Cono con ensamble GARCH+HAR (se guarda en paralelo para compararlo hacia adelante):
 
 | Horizonte | n | Dentro del 90 % (ensamble) |
 |---|---|---|
-| 24 h | 32 | 84 % |
-| 72 h | 30 | 77 % |
+| 24 h | 33 | 82 % |
+| 72 h | 31 | 74 % |
 
 Cono implícito de opciones (SVI + Breeden-Litzenberger, medida neutral al riesgo):
 
 | Horizonte | n | Dentro del 90 % (opciones) |
 |---|---|---|
-| 24 h | 31 | 90 % |
-| 72 h | 29 | 93 % |
+| 24 h | 32 | 91 % |
+| 72 h | 30 | 93 % |
 
 Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicciones diarias consecutivas se solapan a 72 h.
 
@@ -39,36 +39,36 @@ Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicci
 | Funding muy positivo | 72 h | 0 | — | — |
 | OI con caída fuerte en 1 d | 24 h | 6 | +2.42 % | 50 % |
 | OI con caída fuerte en 1 d | 72 h | 6 | +2.00 % | 67 % |
-| Sin lectura extrema | 24 h | 24 | -0.26 % | 46 % |
-| Sin lectura extrema | 72 h | 22 | -2.32 % | 45 % |
+| Sin lectura extrema | 24 h | 25 | -0.08 % | 48 % |
+| Sin lectura extrema | 72 h | 23 | -1.74 % | 48 % |
 
 Hipótesis a contrastar: tras extremos de funding y OI, el precio tiende a continuar y no a revertir.
 No se saca ninguna conclusión con menos de 30 eventos independientes por fila.
 
 ## ETH
 
-Predicciones guardadas: **33**. Puntuadas (vencidas): **62**.
+Predicciones guardadas: **34**. Puntuadas (vencidas): **64**.
 
 ### Cobertura del cono
 
 | Horizonte | n | Dentro del 50 % | Dentro del 90 % |
 |---|---|---|---|
-| 24 h | 32 | 31 % | 91 % |
-| 72 h | 30 | 57 % | 87 % |
+| 24 h | 33 | 30 % | 91 % |
+| 72 h | 31 | 55 % | 87 % |
 
 Cono con ensamble GARCH+HAR (se guarda en paralelo para compararlo hacia adelante):
 
 | Horizonte | n | Dentro del 90 % (ensamble) |
 |---|---|---|
-| 24 h | 32 | 81 % |
-| 72 h | 30 | 80 % |
+| 24 h | 33 | 82 % |
+| 72 h | 31 | 77 % |
 
 Cono implícito de opciones (SVI + Breeden-Litzenberger, medida neutral al riesgo):
 
 | Horizonte | n | Dentro del 90 % (opciones) |
 |---|---|---|
-| 24 h | 31 | 94 % |
-| 72 h | 29 | 90 % |
+| 24 h | 32 | 94 % |
+| 72 h | 30 | 90 % |
 
 Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicciones diarias consecutivas se solapan a 72 h.
 
@@ -82,29 +82,29 @@ Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicci
 | Funding muy positivo | 72 h | 0 | — | — |
 | OI con caída fuerte en 1 d | 24 h | 2 | +3.00 % | 50 % |
 | OI con caída fuerte en 1 d | 72 h | 2 | +2.59 % | 100 % |
-| Sin lectura extrema | 24 h | 27 | -0.24 % | 44 % |
-| Sin lectura extrema | 72 h | 25 | -0.80 % | 52 % |
+| Sin lectura extrema | 24 h | 28 | -0.16 % | 46 % |
+| Sin lectura extrema | 72 h | 26 | -0.47 % | 54 % |
 
 Hipótesis a contrastar: tras extremos de funding y OI, el precio tiende a continuar y no a revertir.
 No se saca ninguna conclusión con menos de 30 eventos independientes por fila.
 
 ## SOL
 
-Predicciones guardadas: **33**. Puntuadas (vencidas): **62**.
+Predicciones guardadas: **34**. Puntuadas (vencidas): **64**.
 
 ### Cobertura del cono
 
 | Horizonte | n | Dentro del 50 % | Dentro del 90 % |
 |---|---|---|---|
-| 24 h | 32 | 41 % | 91 % |
-| 72 h | 30 | 53 % | 90 % |
+| 24 h | 33 | 39 % | 91 % |
+| 72 h | 31 | 52 % | 90 % |
 
 Cono con ensamble GARCH+HAR (se guarda en paralelo para compararlo hacia adelante):
 
 | Horizonte | n | Dentro del 90 % (ensamble) |
 |---|---|---|
-| 24 h | 32 | 91 % |
-| 72 h | 30 | 90 % |
+| 24 h | 33 | 91 % |
+| 72 h | 31 | 87 % |
 
 Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicciones diarias consecutivas se solapan a 72 h.
 
@@ -118,8 +118,8 @@ Nominal: 50 % y 90 %. Con pocas predicciones la cobertura es ruido; las predicci
 | Funding muy positivo | 72 h | 0 | — | — |
 | OI con caída fuerte en 1 d | 24 h | 4 | +1.51 % | 50 % |
 | OI con caída fuerte en 1 d | 72 h | 4 | +2.57 % | 75 % |
-| Sin lectura extrema | 24 h | 28 | -0.67 % | 39 % |
-| Sin lectura extrema | 72 h | 26 | -1.91 % | 31 % |
+| Sin lectura extrema | 24 h | 29 | -0.53 % | 41 % |
+| Sin lectura extrema | 72 h | 27 | -1.52 % | 33 % |
 
 Hipótesis a contrastar: tras extremos de funding y OI, el precio tiende a continuar y no a revertir.
 No se saca ninguna conclusión con menos de 30 eventos independientes por fila.
