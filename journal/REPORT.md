@@ -4,7 +4,7 @@ Sesgo aplicado al cono: 0. Las lecturas son contexto y se validan aquí hacia ad
 
 ## BTC
 
-Predicciones guardadas: **35**. Puntuadas (vencidas): **66**.
+Predicciones guardadas: **36**. Puntuadas (vencidas): **66**.
 
 ### Cobertura del cono
 
@@ -47,7 +47,7 @@ No se saca ninguna conclusión con menos de 30 eventos independientes por fila.
 
 ## ETH
 
-Predicciones guardadas: **35**. Puntuadas (vencidas): **66**.
+Predicciones guardadas: **36**. Puntuadas (vencidas): **66**.
 
 ### Cobertura del cono
 
@@ -90,7 +90,7 @@ No se saca ninguna conclusión con menos de 30 eventos independientes por fila.
 
 ## SOL
 
-Predicciones guardadas: **35**. Puntuadas (vencidas): **66**.
+Predicciones guardadas: **36**. Puntuadas (vencidas): **66**.
 
 ### Cobertura del cono
 
